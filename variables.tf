@@ -15,7 +15,7 @@ variable "project_id" {
 }
 
 variable "repositories" {
-  description = "The location of the artifact registry repository"
+  description = "The list of artifact registry repositories to manage"
   type = list(object({
     name        = string
     location    = string
