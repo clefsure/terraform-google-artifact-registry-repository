@@ -40,3 +40,5 @@ gcloud services enable artifactregistry.googleapis.com --project "$PROJECT"
 export TF_VAR_project_id="$PROJECT"
 ./scripts/test.sh
 ```
+
+Releases come from conventional commits on `main`. Merging the release pull request tags `vX.Y.Z` and creates the GitHub Release. Terraform Cloud publishes that tag as the private registry version.
